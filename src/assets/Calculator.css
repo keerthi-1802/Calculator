@@ -1,0 +1,40 @@
+
+.calculator {
+  max-width: 350px;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  background-color: rgb(202, 206, 210);
+
+}
+h2{
+    color:black;
+}
+
+.display input {
+  width: 200px;
+  font-size: 22px;
+  padding: 10px;
+  margin-bottom: 15px;
+  text-align: right;
+  background-color:rgb(202, 206, 210) ;
+  border:2px solid black;
+  color:black;
+
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+ 
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  cursor: pointer;
+  background-color: aliceblue;
+  color:black;
+}
